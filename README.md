@@ -1,4 +1,4 @@
-![Team_logo](Varden_ocean.svg)
+![Team_logo](VARDEN_forest.svg)
 
 
 # Varden SCTB

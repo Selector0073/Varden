@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" viewBox="0 0 456 140">
+    <style>
+        * {
+            font-family: Courier, monospace;
+            font-size: 14px;
+        }
+        tspan, text {
+            font-variant-ligatures: none;
+            dominant-baseline: central;
+            white-space: pre;
+            fill: #bbbbbb;
+        }
+        .bg {
+            stroke-width: "0.5px";
+        }
+        
+        .fc0 { fill: #134e5e; }
+        .fc1 { fill: #15505f; }
+        .fc2 { fill: #16525f; }
+        .fc3 { fill: #185360; }
+        .fc4 { fill: #1a5560; }
+        .fc5 { fill: #1b5761; }
+        .fc6 { fill: #1d5962; }
+        .fc7 { fill: #1f5b62; }
+        .fc8 { fill: #205c63; }
+        .fc9 { fill: #225e63; }
+        .fc10 { fill: #246064; }
+        .fc11 { fill: #256265; }
+        .fc12 { fill: #276365; }
+        .fc13 { fill: #296566; }
+        .fc14 { fill: #2b6767; }
+        .fc15 { fill: #2c6967; }
+        .fc16 { fill: #2e6b68; }
+        .fc17 { fill: #306c68; }
+        .fc18 { fill: #316e69; }
+        .fc19 { fill: #33706a; }
+        .fc20 { fill: #35726a; }
+        .fc21 { fill: #36746b; }
+        .fc22 { fill: #38756b; }
+        .fc23 { fill: #3a776c; }
+        .fc24 { fill: #3b796d; }
+        .fc25 { fill: #3d7b6d; }
+        .fc26 { fill: #3f7c6e; }
+        .fc27 { fill: #407e6e; }
+        .fc28 { fill: #42806f; }
+        .fc29 { fill: #448270; }
+        .fc30 { fill: #458470; }
+        .fc31 { fill: #478571; }
+        .fc32 { fill: #498771; }
+        .fc33 { fill: #4a8972; }
+        .fc34 { fill: #4c8b73; }
+        .fc35 { fill: #4e8d73; }
+        .fc36 { fill: #4f8e74; }
+        .fc37 { fill: #519074; }
+        .fc38 { fill: #539275; }
+        .fc39 { fill: #549476; }
+        .fc40 { fill: #569576; }
+        .fc41 { fill: #589777; }
+        .fc42 { fill: #5a9978; }
+        .fc43 { fill: #5b9b78; }
+        .fc44 { fill: #5d9d79; }
+        .fc45 { fill: #5f9e79; }
+        .fc46 { fill: #60a07a; }
+        .fc47 { fill: #62a27b; }
+        .fc48 { fill: #64a47b; }
+        .fc49 { fill: #65a67c; }
+        .fc50 { fill: #67a77c; }
+        .fc51 { fill: #69a97d; }
+        .fc52 { fill: #6aab7e; }
+        .fc53 { fill: #6cad7e; }
+        .fc54 { fill: #6eae7f; }
+        .fc55 { fill: #6fb07f; }
+        .fc56 { fill: #71b280; }
+    </style>
+<text x="0" y="35"><tspan x="0" class="fc0"> </tspan><tspan x="8" class="fc1">█</tspan><tspan x="16" class="fc2">█</tspan><tspan x="24" class="fc3">╗</tspan><tspan x="32" class="fc4"> </tspan><tspan x="40" class="fc5"> </tspan><tspan x="48" class="fc6"> </tspan><tspan x="56" class="fc7">█</tspan><tspan x="64" class="fc8">█</tspan><tspan x="72" class="fc9">╗</tspan><tspan x="80" class="fc10"> </tspan><tspan x="88" class="fc11"> </tspan><tspan x="96" class="fc12">█</tspan><tspan x="104" class="fc13">█</tspan><tspan x="112" class="fc14">█</tspan><tspan x="120" class="fc15">█</tspan><tspan x="128" class="fc16">█</tspan><tspan x="136" class="fc17">╗</tspan><tspan x="144" class="fc18"> </tspan><tspan x="152" class="fc19"> </tspan><tspan x="160" class="fc20">█</tspan><tspan x="168" class="fc21">█</tspan><tspan x="176" class="fc22">█</tspan><tspan x="184" class="fc23">█</tspan><tspan x="192" class="fc24">█</tspan><tspan x="200" class="fc25">█</tspan><tspan x="208" class="fc26">╗</tspan><tspan x="216" class="fc27"> </tspan><tspan x="224" class="fc28"> </tspan><tspan x="232" class="fc29">█</tspan><tspan x="240" class="fc30">█</tspan><tspan x="248" class="fc31">█</tspan><tspan x="256" class="fc32">█</tspan><tspan x="264" class="fc33">█</tspan><tspan x="272" class="fc34">█</tspan><tspan x="280" class="fc35">╗</tspan><tspan x="288" class="fc36"> </tspan><tspan x="296" class="fc37"> </tspan><tspan x="304" class="fc38">█</tspan><tspan x="312" class="fc39">█</tspan><tspan x="320" class="fc40">█</tspan><tspan x="328" class="fc41">█</tspan><tspan x="336" class="fc42">█</tspan><tspan x="344" class="fc43">█</tspan><tspan x="352" class="fc44">█</tspan><tspan x="360" class="fc45">╗</tspan><tspan x="368" class="fc46"> </tspan><tspan x="376" class="fc47">█</tspan><tspan x="384" class="fc48">█</tspan><tspan x="392" class="fc49">█</tspan><tspan x="400" class="fc50">╗</tspan><tspan x="408" class="fc51"> </tspan><tspan x="416" class="fc52"> </tspan><tspan x="424" class="fc53"> </tspan><tspan x="432" class="fc54">█</tspan><tspan x="440" class="fc55">█</tspan><tspan x="448" class="fc56">╗</tspan></text>
+<text x="0" y="49"><tspan x="0" class="fc0"> </tspan><tspan x="8" class="fc1">█</tspan><tspan x="16" class="fc2">█</tspan><tspan x="24" class="fc3">║</tspan><tspan x="32" class="fc4"> </tspan><tspan x="40" class="fc5"> </tspan><tspan x="48" class="fc6"> </tspan><tspan x="56" class="fc7">█</tspan><tspan x="64" class="fc8">█</tspan><tspan x="72" class="fc9">║</tspan><tspan x="80" class="fc10"> </tspan><tspan x="88" class="fc11">█</tspan><tspan x="96" class="fc12">█</tspan><tspan x="104" class="fc13">╔</tspan><tspan x="112" class="fc14">═</tspan><tspan x="120" class="fc15">═</tspan><tspan x="128" class="fc16">█</tspan><tspan x="136" class="fc17">█</tspan><tspan x="144" class="fc18">╗</tspan><tspan x="152" class="fc19"> </tspan><tspan x="160" class="fc20">█</tspan><tspan x="168" class="fc21">█</tspan><tspan x="176" class="fc22">╔</tspan><tspan x="184" class="fc23">═</tspan><tspan x="192" class="fc24">═</tspan><tspan x="200" class="fc25">█</tspan><tspan x="208" class="fc26">█</tspan><tspan x="216" class="fc27">╗</tspan><tspan x="224" class="fc28"> </tspan><tspan x="232" class="fc29">█</tspan><tspan x="240" class="fc30">█</tspan><tspan x="248" class="fc31">╔</tspan><tspan x="256" class="fc32">═</tspan><tspan x="264" class="fc33">═</tspan><tspan x="272" class="fc34">█</tspan><tspan x="280" class="fc35">█</tspan><tspan x="288" class="fc36">╗</tspan><tspan x="296" class="fc37"> </tspan><tspan x="304" class="fc38">█</tspan><tspan x="312" class="fc39">█</tspan><tspan x="320" class="fc40">╔</tspan><tspan x="328" class="fc41">═</tspan><tspan x="336" class="fc42">═</tspan><tspan x="344" class="fc43">═</tspan><tspan x="352" class="fc44">═</tspan><tspan x="360" class="fc45">╝</tspan><tspan x="368" class="fc46"> </tspan><tspan x="376" class="fc47">█</tspan><tspan x="384" class="fc48">█</tspan><tspan x="392" class="fc49">█</tspan><tspan x="400" class="fc50">█</tspan><tspan x="408" class="fc51">╗</tspan><tspan x="416" class="fc52"> </tspan><tspan x="424" class="fc53"> </tspan><tspan x="432" class="fc54">█</tspan><tspan x="440" class="fc55">█</tspan><tspan x="448" class="fc56">║</tspan></text>
+<text x="0" y="63"><tspan x="0" class="fc0"> </tspan><tspan x="8" class="fc1">█</tspan><tspan x="16" class="fc2">█</tspan><tspan x="24" class="fc3">║</tspan><tspan x="32" class="fc4"> </tspan><tspan x="40" class="fc5"> </tspan><tspan x="48" class="fc6"> </tspan><tspan x="56" class="fc7">█</tspan><tspan x="64" class="fc8">█</tspan><tspan x="72" class="fc9">║</tspan><tspan x="80" class="fc10"> </tspan><tspan x="88" class="fc11">█</tspan><tspan x="96" class="fc12">█</tspan><tspan x="104" class="fc13">█</tspan><tspan x="112" class="fc14">█</tspan><tspan x="120" class="fc15">█</tspan><tspan x="128" class="fc16">█</tspan><tspan x="136" class="fc17">█</tspan><tspan x="144" class="fc18">║</tspan><tspan x="152" class="fc19"> </tspan><tspan x="160" class="fc20">█</tspan><tspan x="168" class="fc21">█</tspan><tspan x="176" class="fc22">█</tspan><tspan x="184" class="fc23">█</tspan><tspan x="192" class="fc24">█</tspan><tspan x="200" class="fc25">█</tspan><tspan x="208" class="fc26">╔</tspan><tspan x="216" class="fc27">╝</tspan><tspan x="224" class="fc28"> </tspan><tspan x="232" class="fc29">█</tspan><tspan x="240" class="fc30">█</tspan><tspan x="248" class="fc31">║</tspan><tspan x="256" class="fc32"> </tspan><tspan x="264" class="fc33"> </tspan><tspan x="272" class="fc34">█</tspan><tspan x="280" class="fc35">█</tspan><tspan x="288" class="fc36">║</tspan><tspan x="296" class="fc37"> </tspan><tspan x="304" class="fc38">█</tspan><tspan x="312" class="fc39">█</tspan><tspan x="320" class="fc40">█</tspan><tspan x="328" class="fc41">█</tspan><tspan x="336" class="fc42">█</tspan><tspan x="344" class="fc43">╗</tspan><tspan x="352" class="fc44"> </tspan><tspan x="360" class="fc45"> </tspan><tspan x="368" class="fc46"> </tspan><tspan x="376" class="fc47">█</tspan><tspan x="384" class="fc48">█</tspan><tspan x="392" class="fc49">╔</tspan><tspan x="400" class="fc50">█</tspan><tspan x="408" class="fc51">█</tspan><tspan x="416" class="fc52">╗</tspan><tspan x="424" class="fc53"> </tspan><tspan x="432" class="fc54">█</tspan><tspan x="440" class="fc55">█</tspan><tspan x="448" class="fc56">║</tspan></text>
+<text x="0" y="77"><tspan x="0" class="fc0"> </tspan><tspan x="8" class="fc1">╚</tspan><tspan x="16" class="fc2">█</tspan><tspan x="24" class="fc3">█</tspan><tspan x="32" class="fc4">╗</tspan><tspan x="40" class="fc5"> </tspan><tspan x="48" class="fc6">█</tspan><tspan x="56" class="fc7">█</tspan><tspan x="64" class="fc8">╔</tspan><tspan x="72" class="fc9">╝</tspan><tspan x="80" class="fc10"> </tspan><tspan x="88" class="fc11">█</tspan><tspan x="96" class="fc12">█</tspan><tspan x="104" class="fc13">╔</tspan><tspan x="112" class="fc14">═</tspan><tspan x="120" class="fc15">═</tspan><tspan x="128" class="fc16">█</tspan><tspan x="136" class="fc17">█</tspan><tspan x="144" class="fc18">║</tspan><tspan x="152" class="fc19"> </tspan><tspan x="160" class="fc20">█</tspan><tspan x="168" class="fc21">█</tspan><tspan x="176" class="fc22">╔</tspan><tspan x="184" class="fc23">═</tspan><tspan x="192" class="fc24">═</tspan><tspan x="200" class="fc25">█</tspan><tspan x="208" class="fc26">█</tspan><tspan x="216" class="fc27">╗</tspan><tspan x="224" class="fc28"> </tspan><tspan x="232" class="fc29">█</tspan><tspan x="240" class="fc30">█</tspan><tspan x="248" class="fc31">║</tspan><tspan x="256" class="fc32"> </tspan><tspan x="264" class="fc33"> </tspan><tspan x="272" class="fc34">█</tspan><tspan x="280" class="fc35">█</tspan><tspan x="288" class="fc36">║</tspan><tspan x="296" class="fc37"> </tspan><tspan x="304" class="fc38">█</tspan><tspan x="312" class="fc39">█</tspan><tspan x="320" class="fc40">╔</tspan><tspan x="328" class="fc41">═</tspan><tspan x="336" class="fc42">═</tspan><tspan x="344" class="fc43">╝</tspan><tspan x="352" class="fc44"> </tspan><tspan x="360" class="fc45"> </tspan><tspan x="368" class="fc46"> </tspan><tspan x="376" class="fc47">█</tspan><tspan x="384" class="fc48">█</tspan><tspan x="392" class="fc49">║</tspan><tspan x="400" class="fc50">╚</tspan><tspan x="408" class="fc51">█</tspan><tspan x="416" class="fc52">█</tspan><tspan x="424" class="fc53">╗</tspan><tspan x="432" class="fc54">█</tspan><tspan x="440" class="fc55">█</tspan><tspan x="448" class="fc56">║</tspan></text>
+<text x="0" y="91"><tspan x="0" class="fc0"> </tspan><tspan x="8" class="fc1"> </tspan><tspan x="16" class="fc2">╚</tspan><tspan x="24" class="fc3">█</tspan><tspan x="32" class="fc4">█</tspan><tspan x="40" class="fc5">█</tspan><tspan x="48" class="fc6">█</tspan><tspan x="56" class="fc7">╔</tspan><tspan x="64" class="fc8">╝</tspan><tspan x="72" class="fc9"> </tspan><tspan x="80" class="fc10"> </tspan><tspan x="88" class="fc11">█</tspan><tspan x="96" class="fc12">█</tspan><tspan x="104" class="fc13">║</tspan><tspan x="112" class="fc14"> </tspan><tspan x="120" class="fc15"> </tspan><tspan x="128" class="fc16">█</tspan><tspan x="136" class="fc17">█</tspan><tspan x="144" class="fc18">║</tspan><tspan x="152" class="fc19"> </tspan><tspan x="160" class="fc20">█</tspan><tspan x="168" class="fc21">█</tspan><tspan x="176" class="fc22">║</tspan><tspan x="184" class="fc23"> </tspan><tspan x="192" class="fc24"> </tspan><tspan x="200" class="fc25">█</tspan><tspan x="208" class="fc26">█</tspan><tspan x="216" class="fc27">║</tspan><tspan x="224" class="fc28"> </tspan><tspan x="232" class="fc29">█</tspan><tspan x="240" class="fc30">█</tspan><tspan x="248" class="fc31">█</tspan><tspan x="256" class="fc32">█</tspan><tspan x="264" class="fc33">█</tspan><tspan x="272" class="fc34">█</tspan><tspan x="280" class="fc35">╔</tspan><tspan x="288" class="fc36">╝</tspan><tspan x="296" class="fc37"> </tspan><tspan x="304" class="fc38">█</tspan><tspan x="312" class="fc39">█</tspan><tspan x="320" class="fc40">█</tspan><tspan x="328" class="fc41">█</tspan><tspan x="336" class="fc42">█</tspan><tspan x="344" class="fc43">█</tspan><tspan x="352" class="fc44">█</tspan><tspan x="360" class="fc45">╗</tspan><tspan x="368" class="fc46"> </tspan><tspan x="376" class="fc47">█</tspan><tspan x="384" class="fc48">█</tspan><tspan x="392" class="fc49">║</tspan><tspan x="400" class="fc50"> </tspan><tspan x="408" class="fc51">╚</tspan><tspan x="416" class="fc52">█</tspan><tspan x="424" class="fc53">█</tspan><tspan x="432" class="fc54">█</tspan><tspan x="440" class="fc55">█</tspan><tspan x="448" class="fc56">║</tspan></text>
+<text x="0" y="105"><tspan x="0" class="fc0"> </tspan><tspan x="8" class="fc1"> </tspan><tspan x="16" class="fc2"> </tspan><tspan x="24" class="fc3">╚</tspan><tspan x="32" class="fc4">═</tspan><tspan x="40" class="fc5">═</tspan><tspan x="48" class="fc6">═</tspan><tspan x="56" class="fc7">╝</tspan><tspan x="64" class="fc8"> </tspan><tspan x="72" class="fc9"> </tspan><tspan x="80" class="fc10"> </tspan><tspan x="88" class="fc11">╚</tspan><tspan x="96" class="fc12">═</tspan><tspan x="104" class="fc13">╝</tspan><tspan x="112" class="fc14"> </tspan><tspan x="120" class="fc15"> </tspan><tspan x="128" class="fc16">╚</tspan><tspan x="136" class="fc17">═</tspan><tspan x="144" class="fc18">╝</tspan><tspan x="152" class="fc19"> </tspan><tspan x="160" class="fc20">╚</tspan><tspan x="168" class="fc21">═</tspan><tspan x="176" class="fc22">╝</tspan><tspan x="184" class="fc23"> </tspan><tspan x="192" class="fc24"> </tspan><tspan x="200" class="fc25">╚</tspan><tspan x="208" class="fc26">═</tspan><tspan x="216" class="fc27">╝</tspan><tspan x="224" class="fc28"> </tspan><tspan x="232" class="fc29">╚</tspan><tspan x="240" class="fc30">═</tspan><tspan x="248" class="fc31">═</tspan><tspan x="256" class="fc32">═</tspan><tspan x="264" class="fc33">═</tspan><tspan x="272" class="fc34">═</tspan><tspan x="280" class="fc35">╝</tspan><tspan x="288" class="fc36"> </tspan><tspan x="296" class="fc37"> </tspan><tspan x="304" class="fc38">╚</tspan><tspan x="312" class="fc39">═</tspan><tspan x="320" class="fc40">═</tspan><tspan x="328" class="fc41">═</tspan><tspan x="336" class="fc42">═</tspan><tspan x="344" class="fc43">═</tspan><tspan x="352" class="fc44">═</tspan><tspan x="360" class="fc45">╝</tspan><tspan x="368" class="fc46"> </tspan><tspan x="376" class="fc47">╚</tspan><tspan x="384" class="fc48">═</tspan><tspan x="392" class="fc49">╝</tspan><tspan x="400" class="fc50"> </tspan><tspan x="408" class="fc51"> </tspan><tspan x="416" class="fc52">╚</tspan><tspan x="424" class="fc53">═</tspan><tspan x="432" class="fc54">═</tspan><tspan x="440" class="fc55">═</tspan><tspan x="448" class="fc56">╝</tspan></text>
+</svg>
