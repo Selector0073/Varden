@@ -1,5 +1,5 @@
 [package]
-name = "aurora-client"
+name = "varden-client"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
@@ -26,15 +26,15 @@ getrandom = "0.4"
 subtle = "2"
 
 [lib]
-name = "aurora_client"
+name = "varden_client"
 path = "src/lib.rs"
 
 [[bin]]
-name = "aurora-client"
+name = "varden-client"
 path = "src/main.rs"
 
 # Non-interactive companion: connects, runs one command, prints the result.
 # Useful for scripting and for verifying a deployment without a terminal UI.
 [[bin]]
-name = "aurora-connector"
-path = "src/bin/aurora_connector.rs"
+name = "varden-connector"
+path = "src/bin/varden_connector.rs"

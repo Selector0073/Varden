@@ -49,12 +49,12 @@ fn validate(app: &App, form: &FormState) -> Result<ServerProfile, String> {
     // malformed one is rejected here rather than at handshake time, where it
     // would surface as an indistinguishable authentication failure.
     let server_pin = form.fields[3].trim().to_string();
-    if server_pin.len() != aurora_client::connector_crypto::PUB_KEY_LEN * 2
-        || aurora_client::connector_crypto::from_hex(&server_pin).is_err()
+    if server_pin.len() != varden_client::connector_crypto::PUB_KEY_LEN * 2
+        || varden_client::connector_crypto::from_hex(&server_pin).is_err()
     {
         return Err(format!(
             "Server pin must be {} hex characters",
-            aurora_client::connector_crypto::PUB_KEY_LEN * 2
+            varden_client::connector_crypto::PUB_KEY_LEN * 2
         ));
     }
 

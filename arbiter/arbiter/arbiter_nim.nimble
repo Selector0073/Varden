@@ -1,7 +1,7 @@
 # Package
 
 version       = "0.1.0"
-author        = "AuroraBorealis"
+author        = "Varden"
 description   = "arbiter nim part"
 license       = "MIT"
 srcDir        = "src"

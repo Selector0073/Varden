@@ -136,24 +136,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "aurora-client"
-version = "0.1.0"
-dependencies = [
- "aes-gcm",
- "clap",
- "crossterm",
- "ed25519-dalek",
- "getrandom 0.4.3",
- "hkdf",
- "ratatui",
- "serde",
- "serde_json",
- "sha2 0.11.3",
- "subtle",
- "x25519-dalek",
-]
-
-[[package]]
 name = "autocfg"
 version = "1.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1953,6 +1935,24 @@ dependencies = [
  "getrandom 0.4.3",
  "js-sys",
  "wasm-bindgen",
+]
+
+[[package]]
+name = "varden-client"
+version = "0.1.0"
+dependencies = [
+ "aes-gcm",
+ "clap",
+ "crossterm",
+ "ed25519-dalek",
+ "getrandom 0.4.3",
+ "hkdf",
+ "ratatui",
+ "serde",
+ "serde_json",
+ "sha2 0.11.3",
+ "subtle",
+ "x25519-dalek",
 ]
 
 [[package]]

@@ -1,28 +1,28 @@
 //! Non-interactive companion to the TUI.
 //!
-//! `aurora-client` is a terminal UI; this binary does the same job for scripts
+//! `varden-client` is a terminal UI; this binary does the same job for scripts
 //! and for checking a deployment without opening one. It speaks the identical
 //! protocol, so a command that works here works from the UI.
 //!
 //! Usage:
-//!   aurora-connector keygen [--identity PATH]
-//!   aurora-connector catalog --host H --pin HEX [--port N] [--identity PATH]
-//!   aurora-connector call --host H --pin HEX <command> [args...]
+//!   varden-connector keygen [--identity PATH]
+//!   varden-connector catalog --host H --pin HEX [--port N] [--identity PATH]
+//!   varden-connector call --host H --pin HEX <command> [args...]
 
 #![forbid(unsafe_code)]
 
 use std::path::Path;
 use std::process::ExitCode;
 
-use aurora_client::connector::{Backend, Endpoint, default_identity_path};
-use aurora_client::connector_crypto::Identity;
+use varden_client::connector::{Backend, Endpoint, default_identity_path};
+use varden_client::connector_crypto::Identity;
 
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match run(&args) {
         Ok(code) => ExitCode::from(code),
         Err(message) => {
-            eprintln!("aurora-connector: {message}");
+            eprintln!("varden-connector: {message}");
             ExitCode::from(2)
         }
     }
@@ -48,9 +48,9 @@ fn run(args: &[String]) -> Result<u8, String> {
 fn usage() -> String {
     "\
 usage:
-  aurora-connector keygen [--identity PATH]
-  aurora-connector catalog --host H --pin HEX [--port N] [--identity PATH]
-  aurora-connector call --host H --pin HEX <command> [args...]
+  varden-connector keygen [--identity PATH]
+  varden-connector catalog --host H --pin HEX [--port N] [--identity PATH]
+  varden-connector call --host H --pin HEX <command> [args...]
 
 The keygen output line is what the arbiter must list in allowed_keys before this
 client can connect."

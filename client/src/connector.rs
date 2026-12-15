@@ -196,7 +196,7 @@ mod tests {
         // A wrong-length pin is a configuration error; it must be reported as
         // one rather than as an authentication failure after a round trip.
         let mut endpoint = Endpoint::parse("127.0.0.1", 1, "aabb");
-        endpoint.identity_path = "/tmp/aurora-test-identity.key".into();
+        endpoint.identity_path = "/tmp/varden-test-identity.key".into();
         let error = Backend::connect(&endpoint).unwrap_err();
         assert!(
             error.to_string().contains("hex characters"),

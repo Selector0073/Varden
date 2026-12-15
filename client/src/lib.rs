@@ -1,6 +1,6 @@
-//! Aurora Borealis client library.
+//! Varden client library.
 //!
-//! The terminal UI and the non-interactive `aurora-connector` binary share this
+//! The terminal UI and the non-interactive `varden-connector` binary share this
 //! crate: the transport lives here so there is exactly one implementation of the
 //! protocol on the client side, rather than one per binary.
 

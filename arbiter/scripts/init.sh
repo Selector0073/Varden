@@ -1,8 +1,8 @@
 #! Need recheck
 #!/bin/bash
-# AuroraBorealis arbiter installer / first-time setup.
+# Varden arbiter installer / first-time setup.
 
-#* curl -fsSL https://raw.githubusercontent.com/Selector0073/AuroraBorealis-SCTB-V2/main/arbiter/scripts/init.sh | bash
+#* curl -fsSL https://raw.githubusercontent.com/Selector0073/Varden/main/arbiter/scripts/init.sh | bash
 
 
 
@@ -14,7 +14,7 @@ WORKER_USER="worker"
 
 #* GitHub release tarball used when bootstrapping from a piped URL.
 GIT_USER="Selector0073"
-GIT_REPO="AuroraBorealis-SCTB-V2"
+GIT_REPO="Varden"
 RELEASE_URL="https://github.com/${GIT_USER}/${GIT_REPO}/releases/latest/download/arbiter.tar.gz"
 
 
@@ -148,7 +148,7 @@ INTERVAL_MIN=${INTERVAL_MIN:-5}
 #* connector: stays active at all times.                                      *#
 cat > /etc/systemd/system/connector.service <<EOF
 [Unit]
-Description=AuroraBorealis connector (client connection)
+Description=Varden connector (client connection)
 After=network-online.target network.target
 Wants=network-online.target
 
@@ -167,7 +167,7 @@ EOF
 #* arbiter_updater: one-shot run daily at 03:00 via its timer.                *#
 cat > /etc/systemd/system/arbiter_updater.service <<EOF
 [Unit]
-Description=AuroraBorealis arbiter updater (one-shot)
+Description=Varden arbiter updater (one-shot)
 
 [Service]
 Type=oneshot
@@ -191,7 +191,7 @@ EOF
 #* mailer: one-shot run every n minutes via its timer.                        *#
 cat > /etc/systemd/system/mailer.service <<EOF
 [Unit]
-Description=AuroraBorealis mailer (notification flusher)
+Description=Varden mailer (notification flusher)
 
 [Service]
 Type=oneshot
@@ -216,7 +216,7 @@ EOF
 #* metric: one-shot run every n minutes via its timer.                        *#
 cat > /etc/systemd/system/metric.service <<EOF
 [Unit]
-Description=AuroraBorealis metric collector
+Description=Varden metric collector
 
 [Service]
 Type=oneshot

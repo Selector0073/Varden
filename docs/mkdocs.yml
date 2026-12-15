@@ -1,4 +1,4 @@
-site_name: SCTB AuroraBorealis Docs
+site_name: SCTB Varden Docs
 theme: readthedocs
 nav:
   - Головна: index.md

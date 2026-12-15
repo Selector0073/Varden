@@ -10,7 +10,7 @@ import conf
 import mailer
 
 const USERNAME {.strdefine.} = "Selector0073"
-const REPO {.strdefine.} = "AuroraBorealis-SCTB-V2"
+const REPO {.strdefine.} = "Varden"
 const
     DOWNLOAD_FILE = "arbiter.tar.gz"
     OUTPUT_FILE = "latest.tar.gz"

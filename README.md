@@ -1,7 +1,7 @@
-![Team_logo](Aurora_Borealis_ocean.svg)
+![Team_logo](Varden_ocean.svg)
 
 
-# AuroraBorealis SCTB
+# Varden SCTB
 
 This repository contains the codebase for the team in Student Construction and Technology Bureau in LNTU.
 
@@ -21,13 +21,13 @@ Make sure you have the following installed:
 Clone the project
 
 ```bash
-  git clone https://github.com/Selector0073/AuroraBorealis-SCTB-V2
+  git clone https://github.com/Selector0073/Varden
 ```
 
 Go to the project directory
 
 ```bash
-  cd AuroraBorealis-SCTB-V2
+  cd Varden
 ```
 
 Create a `.env` file and fill it with the structure `.env.example`
@@ -111,7 +111,7 @@ See the docs home page for the full rules.
 
 ## Links
 
-[Docs](https://aurora-borealis-sctb.netlify.app/)
+[Docs](https://varden.netlify.app/)
 
 [KanbanFlow](https://kanbanflow.com/board/Lz7yheS)
 

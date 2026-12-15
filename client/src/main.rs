@@ -6,8 +6,8 @@ mod ui;
 mod validators;
 
 // The transport lives in the library so the TUI and the scriptable
-// `aurora-connector` binary share one implementation of the protocol.
-use aurora_client::connector;
+// `varden-connector` binary share one implementation of the protocol.
+use varden_client::connector;
 
 use std::{error::Error, io, time::Duration};
 
