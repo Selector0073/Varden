@@ -66,12 +66,6 @@ pub(crate) struct App {
     pub(crate) form_save_area: Option<Rect>,
     pub(crate) form_area: Option<Rect>,
     pub(crate) notice: Option<String>,
-    /// Live session against the selected arbiter, once one is connected.
-    ///
-    /// Held here rather than built per request because the handshake is
-    /// authenticated and expensive: reconnecting for every command would cost
-    /// three round trips and re-derive fresh session keys each time.
-    pub(crate) backend: Option<crate::connector::Backend>,
 }
 
 impl Default for App {
@@ -96,7 +90,6 @@ impl Default for App {
             form_save_area: None,
             form_area: None,
             notice: None,
-            backend: None,
         }
     }
 }

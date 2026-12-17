@@ -1,5 +1,5 @@
 [package]
-name = "varden-client"
+name = "aurora-client"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
@@ -9,32 +9,3 @@ crossterm = "0.29"
 ratatui = "0.30.2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-clap = { version = "4", features = ["derive"] }
-
-# Connector transport. The tunnel is WireGuard, so these provide the
-# application-layer authentication and encryption that sits on top of it:
-# a client that can reach the port still cannot talk to the arbiter without
-# the pinned keys below.
-ed25519-dalek = "3.0.0"
-x25519-dalek = { version = "3.0.0", features = ["static_secrets"] }
-aes-gcm = "0.11.1"
-sha2 = "0.11"
-hkdf = "0.13"
-getrandom = "0.4"
-# Constant-time comparison for pin checks; the handshake must not leak a
-# matching prefix through timing.
-subtle = "2"
-
-[lib]
-name = "varden_client"
-path = "src/lib.rs"
-
-[[bin]]
-name = "varden-client"
-path = "src/main.rs"
-
-# Non-interactive companion: connects, runs one command, prints the result.
-# Useful for scripting and for verifying a deployment without a terminal UI.
-[[bin]]
-name = "varden-connector"
-path = "src/bin/varden_connector.rs"

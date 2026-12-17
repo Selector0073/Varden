@@ -1,8 +1,8 @@
 #! Need recheck
 #!/bin/bash
-# Varden arbiter installer / first-time setup.
+# AuroraBorealis arbiter installer / first-time setup.
 
-#* curl -fsSL https://raw.githubusercontent.com/Selector0073/Varden/main/arbiter/scripts/init.sh | bash
+#* curl -fsSL https://raw.githubusercontent.com/Selector0073/AuroraBorealis-SCTB-V2/main/arbiter/scripts/init.sh | bash
 
 
 
@@ -14,7 +14,7 @@ WORKER_USER="worker"
 
 #* GitHub release tarball used when bootstrapping from a piped URL.
 GIT_USER="Selector0073"
-GIT_REPO="Varden"
+GIT_REPO="AuroraBorealis-SCTB-V2"
 RELEASE_URL="https://github.com/${GIT_USER}/${GIT_REPO}/releases/latest/download/arbiter.tar.gz"
 
 
@@ -116,12 +116,6 @@ processes=
 last_metric_clean=0
 metric_max_age_sec=${metric_max_age_sec}
 interval_min=${interval_min}
-# Connector (client command channel). Set connector_allow_file to a file of
-# client public keys, one per line; the connector refuses to start with none.
-connector_bind=0.0.0.0
-connector_port=7447
-connector_identity=/root/.connector/server.key
-connector_allow_file=/root/.connector/allowed_keys
 EOF
 fi
 
@@ -148,7 +142,7 @@ INTERVAL_MIN=${INTERVAL_MIN:-5}
 #* connector: stays active at all times.                                      *#
 cat > /etc/systemd/system/connector.service <<EOF
 [Unit]
-Description=Varden connector (client connection)
+Description=AuroraBorealis connector (client connection)
 After=network-online.target network.target
 Wants=network-online.target
 
@@ -167,7 +161,7 @@ EOF
 #* arbiter_updater: one-shot run daily at 03:00 via its timer.                *#
 cat > /etc/systemd/system/arbiter_updater.service <<EOF
 [Unit]
-Description=Varden arbiter updater (one-shot)
+Description=AuroraBorealis arbiter updater (one-shot)
 
 [Service]
 Type=oneshot
@@ -191,7 +185,7 @@ EOF
 #* mailer: one-shot run every n minutes via its timer.                        *#
 cat > /etc/systemd/system/mailer.service <<EOF
 [Unit]
-Description=Varden mailer (notification flusher)
+Description=AuroraBorealis mailer (notification flusher)
 
 [Service]
 Type=oneshot
@@ -216,7 +210,7 @@ EOF
 #* metric: one-shot run every n minutes via its timer.                        *#
 cat > /etc/systemd/system/metric.service <<EOF
 [Unit]
-Description=Varden metric collector
+Description=AuroraBorealis metric collector
 
 [Service]
 Type=oneshot
@@ -310,13 +304,6 @@ mkdir -p "${CONFIG_FOLDER_PATH}"
 mv -f config.toml "${CONFIG_FOLDER_PATH}"
 
 #* The arbiter processes were already enabled above - just make sure they are up.
-#*
-#* The connector exits non-zero rather than listening without an allowlist, so
-#* make sure the directory it reads exists; the operator drops client public
-#* keys into allowed_keys afterwards. Without this a fresh install would
-#* restart-loop until they did.
-mkdir -p /root/.connector
-touch /root/.connector/allowed_keys
 systemctl restart connector.service || true
 
 echo

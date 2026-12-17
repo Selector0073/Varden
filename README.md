@@ -111,7 +111,7 @@ See the docs home page for the full rules.
 
 ## Links
 
-[Docs](https://varden.netlify.app/)
+[Docs](https://selector0073.github.io/Varden/)
 
 [KanbanFlow](https://kanbanflow.com/board/Lz7yheS)
 

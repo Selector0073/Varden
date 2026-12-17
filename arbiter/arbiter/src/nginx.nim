@@ -184,11 +184,11 @@ proc read_nginx*(domain: string, param = "all"): string =
 ##
 ## Arguments:
 ##   - ``domain``:    site (domain) name.
-##   - ``old_value``: substring to match.
+##   - ``name``:      substring to match.
 ##   - ``new_value``: replacement.
 ##
 ## Returns ``0`` on success, ``1`` on failure (notification is sent).
-proc update_nginx*(domain, old_value, new_value: string): int =
+proc update_nginx*(domain, name, new_value: string): int =
     let filePath = fmt"{SYSTEMD_DIR}/{domain}"
     if not fileExists(filePath):
         send_msg("error", "Nginx site config not found", "nginx/update_nginx", filePath)
@@ -197,7 +197,7 @@ proc update_nginx*(domain, old_value, new_value: string): int =
     try:
         var linesSeq = readFile(filePath).splitLines()
         for i in 0 ..< linesSeq.len:
-            if linesSeq[i].contains(old_value):
+            if linesSeq[i].contains(name):
                 linesSeq[i] = new_value
         writeFile(filePath, linesSeq.join("\n") & "\n")
         return 0

@@ -41,28 +41,11 @@ fn validate(app: &App, form: &FormState) -> Result<ServerProfile, String> {
     {
         return Err("WireGuard address must be a hostname or IP address".into());
     }
-    let grpc_port =
-        grpc_port.ok_or_else(|| "Connector port must be between 1 and 65535".to_string())?;
-
-    // The pin is the server's Ed25519 public key in hex. It is the only thing
-    // that distinguishes the real arbiter from an impostor on the tunnel, so a
-    // malformed one is rejected here rather than at handshake time, where it
-    // would surface as an indistinguishable authentication failure.
-    let server_pin = form.fields[3].trim().to_string();
-    if server_pin.len() != varden_client::connector_crypto::PUB_KEY_LEN * 2
-        || varden_client::connector_crypto::from_hex(&server_pin).is_err()
-    {
-        return Err(format!(
-            "Server pin must be {} hex characters",
-            varden_client::connector_crypto::PUB_KEY_LEN * 2
-        ));
-    }
-
+    let grpc_port = grpc_port.ok_or_else(|| "gRPC port must be between 1 and 65535".to_string())?;
     let profile = ServerProfile {
         name: name.into(),
         wireguard_address: wireguard_address.into(),
         grpc_port,
-        server_pin,
     };
     if app.profiles.iter().any(|item| {
         item.wireguard_address == profile.wireguard_address && item.grpc_port == profile.grpc_port

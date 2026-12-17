@@ -3,12 +3,6 @@ pub struct ServerProfile {
     pub name: String,
     pub wireguard_address: String,
     pub grpc_port: u16,
-    /// Hex Ed25519 public key the arbiter must prove it owns.
-    ///
-    /// This is the pin: it is what makes the tunnel's server identity
-    /// trustworthy without a CA, so it is collected with the address rather than
-    /// discovered from the network.
-    pub server_pin: String,
 }
 
 #[derive(Clone)]

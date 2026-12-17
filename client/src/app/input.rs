@@ -106,10 +106,10 @@ impl App {
                     form.fields[0] = next.to_string();
                 }
             }
-            KeyCode::Char(c)
-                if !c.is_control() && !(form.kind == FormKind::Service && form.active == 0) =>
-            {
-                form.fields[form.active].push(c);
+            KeyCode::Char(c) if !c.is_control() => {
+                if !(form.kind == FormKind::Service && form.active == 0) {
+                    form.fields[form.active].push(c);
+                }
             }
             _ => {}
         }
@@ -146,13 +146,13 @@ impl App {
     }
 
     fn activate_popup(&mut self) {
-        if self.popup_selected == 0
-            && let Some(target) = self.popup_target.take()
-        {
-            self.metric_target = Some(target);
-            self.page = Page::Metrics;
-            self.selected = 0;
-            return;
+        if self.popup_selected == 0 {
+            if let Some(target) = self.popup_target.take() {
+                self.metric_target = Some(target);
+                self.page = Page::Metrics;
+                self.selected = 0;
+                return;
+            }
         }
         self.popup_target = None;
     }
@@ -182,11 +182,12 @@ impl App {
                     .is_some_and(|area| area.contains(position))
                 {
                     validators::submit_form(self);
-                } else if let Some(area) = self.form_fields_area
-                    && area.contains(position)
-                    && let Some(form) = self.form.as_mut()
-                {
-                    form.active = (event.row - area.y) as usize;
+                } else if let Some(area) = self.form_fields_area {
+                    if area.contains(position) {
+                        if let Some(form) = self.form.as_mut() {
+                            form.active = (event.row - area.y) as usize;
+                        }
+                    }
                 }
             }
             if self.form.is_some() {
@@ -222,19 +223,18 @@ impl App {
                             self.metric_target = None;
                         }
                     }
-                } else if let Some(area) = self.list_area
-                    && area.contains(position)
-                    && event.row >= self.list_start_y
-                {
-                    let row = (event.row - self.list_start_y) as usize;
-                    let count = if self.page == Page::Servers {
-                        self.profiles.len()
-                    } else {
-                        self.services.len()
-                    };
-                    if row < count {
-                        self.selected = row;
-                        self.open_selected_popup();
+                } else if let Some(area) = self.list_area {
+                    if area.contains(position) && event.row >= self.list_start_y {
+                        let row = (event.row - self.list_start_y) as usize;
+                        let count = if self.page == Page::Servers {
+                            self.profiles.len()
+                        } else {
+                            self.services.len()
+                        };
+                        if row < count {
+                            self.selected = row;
+                            self.open_selected_popup();
+                        }
                     }
                 }
             }
