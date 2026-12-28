@@ -3,10 +3,11 @@ import std/os
 import std/osproc
 import std/times
 import db_connector/db_sqlite
+
+import conf
 import std/strutils
 import std/json
 
-import conf
 import mailer
 import common
 

@@ -6,7 +6,7 @@ use ratatui::{
     widgets::{Paragraph, Row, Table},
 };
 
-// TODO(gRPC): populate this page from Arbiter. App.services currently starts empty, so this page
+// TODO: populate this page from Arbiter. App.services currently starts empty, so this page
 // shows an unavailable message. get_processes() returns configured watched names, not all systemd
 // units; reconcile that list with created units first.
 pub(super) fn render_services(frame: &mut Frame, app: &mut App, area: Rect) {
@@ -16,7 +16,7 @@ pub(super) fn render_services(frame: &mut Frame, app: &mut App, area: Rect) {
     app.list_start_y = inner.y.saturating_add(1);
     if app.services.is_empty() {
         frame.render_widget(
-            Paragraph::new("Service data is unavailable until the Arbiter gRPC API is connected.")
+            Paragraph::new("Service data is unavailable until an arbiter session is open.")
                 .style(Style::default().fg(Color::Gray))
                 .block(block),
             area,

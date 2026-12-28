@@ -17,7 +17,7 @@ pub(super) fn render_server_form(
     form_fields_area: &mut Option<Rect>,
     form_save_area: &mut Option<Rect>,
 ) {
-    let labels = ["Name", "WireGuard address", "gRPC port"];
+    let labels = ["Name", "Arbiter host", "Arbiter port"];
     let width = 60.min(area.width.saturating_sub(4));
     // Keep the modal compact so every input remains visible at the minimum terminal height.
     // Long architecture notes made Paragraph wrap and pushed the fields below the popup.
@@ -53,7 +53,7 @@ pub(super) fn render_server_form(
             Style::default().fg(Color::Gray),
         ),
         Line::styled(
-            "No server is registered until gRPC is connected.",
+            "A server is registered once its arbiter answers the handshake.",
             Style::default().fg(Color::Gray),
         ),
         Line::raw(""),

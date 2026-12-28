@@ -58,6 +58,7 @@ dependencies = [
  "ratatui",
  "serde",
  "serde_json",
+ "varden-net",
 ]
 
 [[package]]
@@ -1563,6 +1564,13 @@ dependencies = [
  "getrandom 0.4.3",
  "js-sys",
  "wasm-bindgen",
+]
+
+[[package]]
+name = "varden-net"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
 ]
 
 [[package]]

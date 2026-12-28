@@ -80,12 +80,15 @@ mkdir -p "$INSTALL_DIR"
 INSTALLED=0
 
 #* Copy every regular file from the release dir, excluding the installer
-#* scripts (*.sh) and the freshly generated config.toml.
+#* scripts (*.sh), the freshly generated config.toml, and the test binaries
+#* (`arbiter-test` builds *_test/two_nodes/ffi_smoke here so that no executable
+#* is ever left in the source tree; they are not part of a deployment).
 for f in "${BIN_DIR}"/*; do
     #* Skip directories, scripts, and the config we generate below.
     [[ -f "$f" ]] || continue
     case "$(basename "$f")" in
         *.sh|config.toml) continue ;;
+        *_test|two_nodes|ffi_smoke) continue ;;
     esac
     cp -a "$f" "$INSTALL_DIR/"
     chmod +x "$INSTALL_DIR/$(basename "$f")"

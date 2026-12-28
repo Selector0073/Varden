@@ -9,7 +9,8 @@ use ratatui::{
     widgets::{Paragraph, Row, Table},
 };
 
-// TODO(gRPC): replace unavailable placeholders with Arbiter server, service, and alert data.
+// TODO: replace unavailable placeholders with Arbiter server, service, and alert data once the
+// catalog has commands that report them.
 pub(super) fn render_overview(frame: &mut Frame, _app: &App, area: Rect) {
     let rows = Layout::default()
         .direction(Direction::Vertical)
@@ -46,7 +47,7 @@ pub(super) fn render_overview(frame: &mut Frame, _app: &App, area: Rect) {
         .constraints([Constraint::Percentage(57), Constraint::Percentage(43)])
         .split(rows[1]);
     let server_rows = [Row::new([
-        "Server data is unavailable until gRPC is connected.",
+        "Server data is unavailable until an arbiter session is open.",
         "",
         "",
     ])];

@@ -36,6 +36,10 @@ release-app/
 **/nimcache/
 **/nimcache/*
 
+# `nim c -r foo_test.nim` drops the binary next to the source
+arbiter/arbiter/src/service_test
+arbiter/arbiter/src/mailer_test
+
 # Compiled Nim executables
 **/*.exe
 

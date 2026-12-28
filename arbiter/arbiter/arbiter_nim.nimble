@@ -26,5 +26,9 @@ task release, "Compile all project binaries and pack into release-arbiter":
     mkDir releaseDir
     withDir thisDir():
         for b in bin:
-            exec "nim c -d:release --opt:speed --outdir:" & releaseDir &
+            # -d:ssl is not optional for the updater: without it `newHttpClient`
+            # refuses every https:// URL, and the GitHub release check is the
+            # updater's entire purpose. It compiles either way, so the omission
+            # only shows up at runtime as "SSL support is not available".
+            exec "nim c -d:release -d:ssl --opt:speed --outdir:" & releaseDir &
                 " " & srcDir & "/" & b & ".nim"

@@ -1,0 +1,9 @@
+[package]
+name = "varden-net"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Varden client transport: the librats C ABI and the arbiter wire protocol."
+
+[dependencies]
+serde_json = "1"

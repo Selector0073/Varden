@@ -4,8 +4,12 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
 
+[workspace]
+members = ["varden-net"]
+
 [dependencies]
 crossterm = "0.29"
 ratatui = "0.30.2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+varden-net = { path = "varden-net" }

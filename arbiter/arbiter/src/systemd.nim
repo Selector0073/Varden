@@ -17,17 +17,17 @@ const SYSTEMD_DIR = "/etc/systemd/system"
 ##   - ``working_dir``: directory the service is started from.
 ##   - ``exec_start``:  full command line executed by the service.
 ##   - ``restart_sec``: seconds to wait before restarting on failure.
-##   - ``is_max_memmory``: memory limit in MiB (0 disables the limit).
+##   - ``is_max_memory``: memory limit in MiB (0 disables the limit).
 ##
 ## Returns ``0`` on success, ``1`` on failure (invalid name or write error).
 ## On failure it also sends an ``error`` notification via ``send_msg``.
-proc create_systemd*(name, user, working_dir, exec_start: string, restart_sec, is_max_memmory: int32): int =
+proc create_systemd*(name, user, working_dir, exec_start: string, restart_sec, is_max_memory: int32): int =
     if has_forbidden_chars(name):
         send_msg("error", "You tried to create a service with an invalid name", "systemd/create_systemd")
         return 1
 
     let memory_max =
-        if is_max_memmory > 0: fmt"MemoryMax={is_max_memmory}M"
+        if is_max_memory > 0: fmt"MemoryMax={is_max_memory}M"
         else: ""
 
     let config = fmt"""

@@ -5,6 +5,7 @@ mod operations;
 
 use crate::{
     backend::{ServerProfile, ServiceProfile},
+    session::Session,
     validators::FormState,
 };
 
@@ -59,8 +60,11 @@ pub(crate) struct App {
     pub(crate) popup_actions_area: Option<Rect>,
     pub(crate) metric_target: Option<MetricTarget>,
     pub(crate) profiles: Vec<ServerProfile>,
-    // Populated from Arbiter when its gRPC API is connected.
+    // Populated from Arbiter once a session is open and `process.list` answers.
     pub(crate) services: Vec<ServiceProfile>,
+    /// The open connection to an arbiter, if any. Everything remote is read
+    /// through this; `None` means no server has been reached yet.
+    pub(crate) session: Option<Session>,
     pub(crate) form: Option<FormState>,
     pub(crate) form_fields_area: Option<Rect>,
     pub(crate) form_save_area: Option<Rect>,
@@ -81,10 +85,12 @@ impl Default for App {
             popup_selected: 0,
             popup_actions_area: None,
             metric_target: None,
-            // Placeholder until the client can load server profiles from Arbiter over gRPC.
+            // Starts empty: profiles are added through the server form and are only kept
+            // once their arbiter has answered the handshake.
             profiles: Vec::new(),
-            // Placeholder until the client can load services from Arbiter over gRPC.
+            // Nothing populates this yet -- no catalog command lists services.
             services: Vec::new(),
+            session: None,
             form: None,
             form_fields_area: None,
             form_save_area: None,

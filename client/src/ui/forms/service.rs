@@ -62,7 +62,7 @@ pub(super) fn render_service_form(
             Style::default().fg(Color::Gray),
         ),
         Line::styled(
-            "No command is sent until gRPC is connected.",
+            "No command is sent until an arbiter session is open.",
             Style::default().fg(Color::Gray),
         ),
         Line::raw(""),

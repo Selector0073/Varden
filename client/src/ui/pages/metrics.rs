@@ -7,8 +7,8 @@ use ratatui::{
 };
 
 // Current problem: this page has no remote data and must not present mock samples as live.
-// Future gRPC can wrap metric.get_data(process_name), but its collector INSERT currently fails
-// and the API returns all retained points without a time-range/limit argument.
+// Once the collector INSERT works, `metric.get` can supply these rows -- but it returns every
+// retained point with no time-range or limit argument, so the page needs paging first.
 pub(super) fn render_metrics(frame: &mut Frame, app: &mut App, area: Rect) {
     if app.metric_target.is_none() {
         let block = panel("SELECT A SERVER OR SERVICE");

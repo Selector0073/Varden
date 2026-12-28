@@ -33,7 +33,8 @@ pub(super) fn submit(app: &mut App, form: FormState) {
 ///
 /// The name rules mirror `common.has_forbidden_chars`; duplicate detection only
 /// checks the local service list. This validates the form but does not call
-/// `systemd.create_systemd`, because the gRPC contract is not implemented.
+/// `systemd.create_systemd`; that happens in `App::start_service_creation` once an
+/// arbiter session is open.
 fn validate(app: &App, form: &FormState) -> Result<(), String> {
     let server_index = form.fields[0].parse::<usize>().unwrap_or(usize::MAX);
     let service_name = form.fields[1].trim();

@@ -19,7 +19,7 @@ pub(super) fn render_page(frame: &mut Frame, app: &mut App, area: Rect) {
             "Infrastructure overview",
         ),
         Page::Servers => (
-            "Server data is unavailable until the Arbiter gRPC API is connected.",
+            "Server data is unavailable until an arbiter session is open.",
             "Servers",
         ),
         Page::Services => (

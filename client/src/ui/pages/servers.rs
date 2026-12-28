@@ -14,7 +14,7 @@ pub(super) fn render_servers(frame: &mut Frame, app: &mut App, area: Rect) {
     if app.profiles.is_empty() {
         frame.render_widget(
             ratatui::widgets::Paragraph::new(
-                "Server data is unavailable until the Arbiter gRPC API is connected.",
+                "Server data is unavailable until an arbiter session is open.",
             )
             .style(Style::default().fg(Color::Gray))
             .block(block),
